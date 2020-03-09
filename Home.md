@@ -4,3 +4,7 @@
 
 * Official Python Tutorials
 > https://docs.python.org/3/tutorial/index.html
+> https://docs.python.org/3/reference/index.html
+
+* Python eBooks
+> https://greenteapress.com/wp/think-python/
